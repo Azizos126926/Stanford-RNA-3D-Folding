@@ -1,0 +1,21 @@
+experiment:
+  model_type: protenix
+  validation: false
+  seed: 3407
+
+paths:
+  data_root: /kaggle/input/stanford-rna-3d-folding
+  protenix_data_root: /kaggle/input/protenix-checkpoints
+  checkpoint_path: /kaggle/input/protenix-checkpoints/model_v0.2.0.pt
+  output_dir: output
+  submission_path: submission.csv
+  usalign_path: /kaggle/working/USalign
+  rhofold_dir: /kaggle/input/data-for-demo-for-rhofold-plus-with-kaggle-msa/RhoFold-main
+
+protenix:
+  use_msa: false
+  n_cycle: 10
+  n_sample: 5
+  n_step: 225
+  c1_atom_token_index: 12
+  fill_on_failure: 0.0
